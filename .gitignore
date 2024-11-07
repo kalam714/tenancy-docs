@@ -11,3 +11,4 @@ build_staging
 vendor
 cache
 source/assets/build/mix-manifest.json
+config.bat
